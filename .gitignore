@@ -1,0 +1,6 @@
+.venv
+.env
+airflow
+config
+docker-compose.yaml
+logs
